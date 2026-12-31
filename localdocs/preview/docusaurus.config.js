@@ -2,7 +2,7 @@
 module.exports = {
   title: 'Uniswap 开发者文档',
   tagline: 'Uniswap 开发者文档中文版本',
-  url: 'https://localhost',
+  url: 'https://uniswap.localdocs.org',
   baseUrl: '/',
   i18n: { defaultLocale: 'zh-CN', locales: ['zh-CN'] },
   onBrokenLinks: 'warn',
