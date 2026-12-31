@@ -9,6 +9,7 @@
     "check:translations": "node ../scripts/verify-translations.mjs",
     "build": "npm run prepare:content && docusaurus build",
     "start": "npm run prepare:content && docusaurus start",
+    "preview:cloudflare": "npm run build && wrangler preview",
     "deploy:cloudflare": "npm run build && wrangler deploy"
   },
   "dependencies": {
